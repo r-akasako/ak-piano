@@ -12,6 +12,8 @@
 | **[Windows 版](https://github.com/akasako1976-star/ak-piano/releases/latest/download/AK-Piano-Windows.zip)**（約 9 MB） | アプリ・VST3 | Windows 10 / 11（64 ビット） |
 | **[Mac 版](https://github.com/akasako1976-star/ak-piano/releases/latest/download/AK-Piano-Mac.zip)**（約 35 MB） | アプリ・VST3・Audio Units | macOS 11 以降（Intel / Apple シリコン） |
 
+Mac 版は、自動検査で動作を確かめていますが、実際の Mac での演奏はまだ確認できていません。うまく動かないときは、[Issues](https://github.com/akasako1976-star/ak-piano/issues) から教えていただけると助かります。
+
 **[サンプル音を聴く](https://github.com/akasako1976-star/ak-piano/raw/main/audio/AK-Piano-demo.mp3)**（約 60 秒の MP3。Grand S、プリセット「Pop」）
 
 ## 特長
