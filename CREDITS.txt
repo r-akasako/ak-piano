@@ -1,0 +1,25 @@
+AK Piano - Credits
+
+The Grand Y model uses modal parameters derived by analysis from:
+  "Salamander Grand Piano V3" by Alexander Holm
+  Licensed under Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Source: https://github.com/sfzinstruments/SalamanderGrandPiano
+  Changes: the recordings were analysed into numerical vibration parameters; no audio is included.
+
+The Grand S model uses modal parameters derived by analysis from:
+  "Grand Piano, Steinway B" in the Versilian Community Sample Library (VCSL), Versilian Studios LLC, CC0 1.0
+  Source: https://github.com/sgossner/VCSL
+  Changes: the recordings were analysed into numerical vibration parameters; no audio is included.
+  Its treble (above F#4) also blends in parameters of the Grand Y model (Salamander Grand Piano V3, see above).
+
+The Upright model uses modal parameters derived by analysis from:
+  "Upright Piano KW" (FreePats project), CC0 1.0
+  Source: https://github.com/freepats/upright-piano-KW
+
+Names of piano makers appear above only to identify the source recordings. They are trademarks of their
+owners, who have no connection with and do not endorse this product.
+
+The logo lettering was drawn from the Outfit typeface (Copyright 2021 The Outfit Project Authors, SIL Open Font License 1.1).
+
+Built with JUCE (https://juce.com). The licences of the software parts are in LICENSES.txt.
+VST is a registered trademark of Steinberg Media Technologies GmbH, registered in Europe and other countries.
