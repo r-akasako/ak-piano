@@ -7,12 +7,10 @@
 
 ## ダウンロード
 
-**いま公開の準備をしています。もうしばらくお待ちください。**
-
 | | 入っているもの | 対応 |
 |---|---|---|
-| **Windows 版**（約 9 MB） | アプリ・VST3 | Windows 10 / 11（64 ビット） |
-| **Mac 版**（約 35 MB） | アプリ・VST3・Audio Units | macOS 11 以降（Intel / Apple シリコン） |
+| **[Windows 版](https://github.com/akasako1976-star/ak-piano/releases/latest/download/AK-Piano-Windows.zip)**（約 9 MB） | アプリ・VST3 | Windows 10 / 11（64 ビット） |
+| **[Mac 版](https://github.com/akasako1976-star/ak-piano/releases/latest/download/AK-Piano-Mac.zip)**（約 35 MB） | アプリ・VST3・Audio Units | macOS 11 以降（Intel / Apple シリコン） |
 
 **[サンプル音を聴く](https://github.com/akasako1976-star/ak-piano/raw/main/audio/AK-Piano-demo.mp3)**（約 60 秒の MP3。Grand S、プリセット「Pop」）
 
@@ -42,7 +40,7 @@
 ### 警告が出る理由
 
 個人制作の無料ソフトなので、有料の「発行元の署名」や「Apple の公証」をつけていません。そのため、Windows と Mac は「発行元を確認できないソフト」として警告を出します。
-安全のため、必ずこのページからダウンロードしてください。
+安全のため、必ずこのページからダウンロードしてください。ファイルが本物かどうかは、[配布ページ](https://github.com/akasako1976-star/ak-piano/releases/latest)に載せている SHA-256 の値でも確かめられます。
 
 ## 使いはじめ
 
