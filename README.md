@@ -61,6 +61,7 @@ Mac 版は、自動検査で動作を確かめていますが、実際の Mac �
 ## ほかのソフト
 
 - [AK Comp](https://github.com/r-akasako/ak-comp)：つまみ 1 つの無料コンプレッサー
+- [AK Vocal FX](https://github.com/r-akasako/ak-vocal-fx)：歌の仕上げに要るものを 1 画面にまとめた、無料のボーカル用エフェクト
 
 ## 権利について
 
