@@ -63,6 +63,7 @@ Mac 版は、自動検査で動作を確かめていますが、実際の Mac �
 - [AK Comp](https://github.com/r-akasako/ak-comp)：つまみ 1 つの無料コンプレッサー
 - [AK Vocal FX](https://github.com/r-akasako/ak-vocal-fx)：歌の仕上げに要るものを 1 画面にまとめた、無料のボーカル用エフェクト
 - [AK Reverb](https://github.com/r-akasako/ak-reverb)：歌と各楽器用のプリセットが 107 種類入った、無料のリバーブ
+- [AK Wide](https://github.com/r-akasako/ak-wide)：つまみを回すだけで音が左右に広がる、無料のエフェクト
 
 ## 権利について
 
