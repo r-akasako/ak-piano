@@ -65,6 +65,7 @@ Mac 版は、自動検査で動作を確かめていますが、実際の Mac �
 - [AK Comp](https://github.com/r-akasako/ak-comp)：つまみ 1 つの無料コンプレッサー
 - [AK Reverb](https://github.com/r-akasako/ak-reverb)：歌と各楽器用のプリセットが 107 種類入った、無料のリバーブ
 - [AK Master](https://github.com/r-akasako/ak-master)：曲全体に入れるだけで、音を整えてちょうどいい音量にする、無料のマスタリング用エフェクト
+- [AK Crazy FX](https://github.com/r-akasako/ak-crazy-fx)：音をめちゃくちゃに変える飛び道具を 15 個集めた、無料のエフェクト集
 
 ## 権利について
 
