@@ -73,5 +73,6 @@ AK Piano は R.Akasako が制作した無料のソフトです。
 音の計算に使った録音の作者とライセンスは [CREDITS.txt](CREDITS.txt)、組み込んでいるソフトウェア部品のライセンスは [LICENSES.txt](LICENSES.txt) に書いてあります。
 
 このソフトは現状のまま提供します。使用したことで生じた損害について、制作者は責任を負いません。
+- [AK Pump](https://github.com/r-akasako/ak-pump)：曲のテンポに合わせて音量を動かし、ダンス曲のような「うねり」を付ける、無料のエフェクト
 
 VST は Steinberg Media Technologies GmbH の登録商標です。
